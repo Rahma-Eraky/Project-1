@@ -1,0 +1,973 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.home-container {
+  width: 100%;
+  height: 100vh;
+  background-image: url("../Images/pexels-julia-m-cameron-4145032.jpg");
+  position: relative;
+  background-size: cover;
+}
+
+.home-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.home-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  width: 1300px;
+}
+
+.home-content h2 {
+  font-size: 50px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.home-content p {
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  color: rgb(161, 161, 161);
+}
+
+.home-content button {
+  padding: 15px;
+  width: 150px;
+  border-radius: 10px;
+  border: none;
+  font-size: 17px;
+  text-transform: capitalize;
+}
+
+.home-content button:hover {
+  opacity: 0.7;
+}
+
+.home-btn2 {
+  background-color: #8FC93A;
+  color: white;
+  margin-left: 20px;
+}
+
+.header {
+  width: 100%;
+  height: 50px;
+  position: fixed;
+  top: 0;
+  background-color: rgba(143, 201, 58, 0.8);
+  z-index: 1;
+  padding-top: 10px;
+}
+
+.home-icon {
+  color: white;
+  margin-left: 20px;
+  font-size: 22px;
+  cursor: pointer;
+  position: absolute;
+  top: 12px;
+}
+
+.home-input {
+  position: relative;
+  border-radius: 15px;
+  padding: 6px;
+  width: 240px;
+  left: 60px;
+  border: none;
+}
+
+.search-icon {
+  position: absolute;
+  top: 17px;
+  left: 65px;
+  z-index: 5;
+  cursor: pointer;
+  color: #1E91D6;
+}
+
+.home-links {
+  float: right;
+}
+
+.home-links li {
+  display: inline-block;
+  margin: 5px 40px 0 0;
+  position: relative;
+}
+
+.home-links li a {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 5px;
+  text-transform: capitalize;
+}
+
+.home-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #1E91D6;
+  transition: 0.5s;
+}
+
+.home-links li a:hover::after {
+  width: 100%;
+}
+
+.blog-dropdown {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  width: 150px;
+  padding: 10px;
+  background-color: #fff;
+  top: 150%;
+  opacity: 0;
+  z-index: 2;
+  border: 1px solid #81b237;
+  border-radius: 10px;
+  visibility: hidden;
+}
+
+.dropdown li a {
+  color: #81b237;
+  display: block;
+  padding: 10px 0px;
+  text-align: center;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.blog-dropdown:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+}
+
+.courses , .pricing , .tips {
+  width: 100%;
+  height: 100vh;
+}
+
+.title {
+  width: 450px;
+  height: 100px;
+  margin: auto;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.feature {
+  height: 600px;
+}
+
+.title h2 {
+  color: #1E91D6;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.courses-title {
+  padding-top: 50px;
+}
+
+.underline {
+  width: 100px;
+  height: 2px;
+  background-color: #8FC93A;
+  margin: auto;
+  margin-top: 10px;
+}
+
+.feature-divs {
+  width: 1300px;
+  height: 250px;
+  margin: auto;
+  text-align: center;
+  margin-top: 50px;
+  border-radius: 10px;
+}
+
+.feature-cards {
+  width: 350px;
+  height: 250px;
+  border: 1px solid #8FC93A;
+  float: left;
+  margin-left: 70px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.feature-divs .feature-cards i {
+  color: #8FC93A;
+  font-size: 35px;
+  margin: 30px 0px 20px;
+}
+
+.feature-divs .feature-cards p {
+  margin: 30px 25px 20px;
+  width: 300px;
+}
+
+.feature-divs .feature-cards a {
+  text-decoration: none;
+  color: #1E91D6;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.feature-cards::before {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: #dff1c5;
+  opacity: 0;
+}
+
+.feature-cards:hover::before {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  opacity: 0.8;
+  transition: 0.7s;
+  z-index: -1;
+}
+
+.feature-cards:hover h2 {
+  color: #1E91D6;
+}
+
+.feature-cards:hover p {
+  color: #44690d;
+}
+
+.feature-cards:hover i {
+  color: #78a732;
+}
+
+.courses {
+  background-color: #f2fbe4;
+}
+
+.courses-divs {
+  width: 1200px;
+  height: 500px;
+  margin: auto;
+  margin-top: 70px;
+  overflow: auto;
+}
+
+.language {
+  width: 320px;
+  height: 200px;
+  float: left;
+  margin: 40px 0px 0px 60px;
+  background-size: cover;
+  position: relative;
+}
+
+.english {
+  background-image: url("../Images/Flag_of_the_United_States_(Web_Colors).svg.png");
+}
+
+.spain {
+  background-image: url("../Images/Bandera_de_España.svg.png");
+}
+
+.france {
+  background-image: url("../Images/france-28463_640.png");
+}
+
+.german {
+  background-image: url("../Images/germany-7895827_1280.png");
+}
+
+.china {
+  background-image: url("../Images/china-2306580_1280.png");
+}
+
+.arabic {
+  background-image: url("../Images/arabia-518637_1280.png");
+}
+
+.lang-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  text-align: center;
+  visibility: hidden;
+}
+
+.language:hover .lang-overlay {
+  visibility: visible;
+  opacity: 1;
+}
+
+.lang-overlay h2 {
+  color: rgb(178, 175, 175);
+  font-size: 40px;
+  margin-top: 30px;
+}
+
+.lang-overlay p {
+  color: white;
+  margin-top: 20px;
+}
+
+.lang-overlay a i {
+  color: white;
+  margin-top: 20px;
+  margin-left: 10px;
+  font-size: 20px;
+  background-color: #8FC93A;
+  width: 50px;
+  height: 30px;
+  border-radius: 10px;
+  line-height: 30px;
+}
+
+.offer .title, .feature .title , .our-team .title , .pricing .title {
+  margin-top: 100px;
+}
+.offer-content {
+  width: 1300px;
+  height: 600px;
+  margin: auto;
+  margin-bottom: 170px;
+}
+
+.offer-cards {
+  border: 1px solid #8FC93A;
+  width: 350px;
+  height: 220px;
+  float: left;
+  margin: 40px;
+  border-radius: 10px;
+  padding: 20px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.offer-cards i {
+  float: left;
+  font-size: 30px;
+  color: #8FC93A;
+  margin-right: 10px;
+  line-height: 35px;
+  font-size: 30px;
+}
+
+.offer-cards h2 {
+  display: inline-block;
+  font-size: 28px;
+  width: 250px;
+  margin-bottom: 10px;
+}
+
+.offer-cards p {
+  width: 250px;
+  margin-left: 48px;
+  color: gray;
+}
+
+.offer-cards::before {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: #dff1c5;
+  opacity: 0;
+}
+
+.offer-cards:hover::before {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  opacity: 0.8;
+  transition: 0.7s;
+  z-index: -1;
+}
+
+.offer-cards:hover h2 {
+  color: #78a732;
+}
+
+.offer-cards:hover p {
+  color: #213109;
+}
+
+.offer-cards:hover i {
+  color: #78a732;
+}
+
+.choose-content {
+  width: 1300px;
+  height: 600px;
+  margin: auto;
+  position: relative;
+}
+
+.choose-title {
+  width: 450px;
+  height: 100px;
+  margin: 150px 0px 0px 0px;
+}
+
+.choose-title h2 {
+  font-size: 50px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #1E91D6;
+  margin-left: 30px;
+}
+
+.choose-underline {
+  width: 80px;
+  height: 2px;
+  background-color: #8FC93A;
+  margin: auto;
+  margin-top: -15px;
+  margin-left: 35px;
+}
+
+.choose-content p {
+  color: rgb(152, 152, 152);
+  margin-left: 35px;
+  width: 630px;
+}
+
+.choose-content li {
+  list-style: none;
+  margin-left: 35px;
+  margin-top: 30px;
+  color: rgb(103, 102, 102);
+}
+
+.choose-content li i {
+  color: #8FC93A;
+  margin-right: 10px;
+}
+
+.choose-photo {
+  width: 350px;
+  height: 500px;
+  position: absolute;
+  top: 0;
+  left: 900px;
+}
+
+.choose-photo img {
+  width: 100%;
+  height: 450px;
+}
+
+.circles-container {
+  text-align: center;
+}
+
+.circles {
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background-color: #44690d;
+  margin-left: 15px;
+  margin-top: 10px;
+  display: inline-block;
+  background-color: rgb(204, 203, 203);
+}
+
+.c1 {
+  background-color: #abd967;
+}
+
+.circles:hover {
+  background-color: #abd967;
+}
+
+.section6 {
+  width: 100%;
+  height: 400px;
+  background-image: url("../Images/multi-ethnic-group-young-men-women-studying-indoors.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.section6-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.section6-content {
+  width: 1200px;
+  height: 200px;
+  margin: auto;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.section6-icon {
+  width: 170px;
+  height: 130px;
+  margin-left: 120px;
+  float: left;
+  margin-top: 50px;
+}
+
+.section6-icon i {
+  color: #8FC93A;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.section6-icon h3 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.section6-icon p {
+  color: rgb(255, 255, 255);
+}
+
+.pricing-content {
+  width: 1300px;
+  height: 600px;
+  margin: auto;
+}
+
+.pricing-cards {
+  border: 1px solid #8FC93A;
+  width: 350px;
+  height: 450px;
+  float: left;
+  margin-left: 70px;
+  margin-top: 50px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.pricing-cards h2 {
+  margin: 30px 0px 20px 0px;
+}
+
+.pricing-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #8FC93A;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.pricing-circle h3 {
+  font-size: 35px;
+  margin-top: 15px;
+}
+
+.pricing-circle span {
+  margin-top: -50px;
+}
+
+.pricing-cards p {
+  margin: 30px 0px 30px 0px;
+  font-weight: bold;
+}
+
+.pricing-cards button {
+  border: 1PX solid #8FC93A;
+  padding: 7px;
+  width: 180px;
+  border-radius: 10px;
+  background-color: rgb(244, 244, 244);
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.pricing-cards::after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 0px;
+  top: 0px;
+  left: 0px;
+  background-color: #dff1c5;
+  opacity: 0.5;
+  z-index: -1;
+  transition: 0.5s;
+  border-radius: 15px;
+}
+
+.pricing-cards:hover::after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  opacity: 0.8;
+}
+
+.pricing-cards:hover h2 {
+  color: #8FC93A;
+}
+
+.pricing-cards:hover .pricing-circle {
+  border: 2px solid #709b30;
+}
+
+.section8 {
+  background-image: url("../Images/teacher-talking-with-her-students-online.jpg");
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+  overflow: auto;
+}
+
+.section8-overlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0;
+  position: absolute;
+}
+
+.people-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 15px;
+}
+
+.img1 {
+  background-image: url("../Images/man-smiling-with-arms-crossed.jpg");
+  background-size: cover;
+}
+
+.img2 {
+  background-image: url("../Images/close-up-portrait-smiling-young-woman-looking-camera.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.section8-people {
+  width: 500px;
+  height: 200px;
+  display: inline-block;
+  margin: 100px 0px 0px 200px;
+}
+
+.sec8-title h2,
+.sec8-title h3 {
+  color: #fff;
+}
+
+.sec8-title h2 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  font-weight: 800;
+  padding-top: 20PX;
+}
+
+.section8-people h3 {
+  margin: 0 0 14px;
+  color: #8FC93A;
+  font-weight: 700;
+}
+
+.section8-people p {
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  line-height: 25px;
+}
+.our-team {
+  height: 700px;
+}
+
+.team-content {
+  width: 1400px;
+  height: 400px;
+  margin: auto;
+}
+
+.team-cards {
+  background-color: rgb(223, 221, 221);
+  width: 30%;
+  height: 350px;
+  border-radius: 15px;
+  float: left;
+  margin: 70px 23px 0px;
+  text-align: center;
+  position: relative;
+}
+
+.team-image {
+  background-color: #1E91D6;
+  width: 350px;
+  height: 200px;
+  margin: auto;
+  margin-top: 30px;
+  position: relative;
+}
+
+.team-image img {
+  width: 350px;
+  height: 200px;
+}
+
+.team-icon {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: block;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+.team-icon a {
+  width: 40px;
+  height: 40px;
+  display: block;
+  color: #fff;
+  background-color: #8FC93A;
+  margin-left: auto;
+}
+
+.team-icon a i {
+  line-height: 40px;
+}
+
+.card-titles h2 {
+  margin: 20px;
+  font-size: 27px;
+}
+
+.card-titles p {
+  color: rgb(103, 102, 102);
+  font-weight: bold;
+}
+
+.team-cards::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: #dff1c5;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.team-cards:hover::before {
+  width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  transition: 0.7s;
+  border-radius: 15px;
+}
+
+.team-cards:hover h2 {
+  color: #1E91D6;
+}
+
+.team-cards:hover p {
+  color: #81b237;
+}
+
+.team-cards:hover .team-icon {
+  visibility: visible;
+}
+
+.tips-content {
+  width: 1400px;
+  height: 560px;
+  margin: auto;
+}
+
+.tips-cards {
+  border: 1px solid #8FC93A;
+  width: 400px;
+  height: 500px;
+  float: left;
+  margin: 33px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+  margin-top: 70px;
+}
+
+.cards-image {
+  width: 300px;
+  height: 250px;
+  margin: auto;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.cards-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+.cards-image span a i {
+  margin-top: 20px;
+  margin-left: 10px;
+  color: #8FC93A;
+}
+
+.cards-image span a {
+  margin: 3px;
+}
+
+.tips-text {
+  margin-top: 50px;
+}
+
+.tips-text h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.tips-text p {
+  width: 350px;
+  margin: auto;
+  margin-bottom: 20px;
+  color: grey;
+}
+
+.tips-text a {
+  text-decoration: none;
+  text-transform: capitalize;
+  font-weight: bold;
+  color: #8FC93A;
+}
+
+.tips-cards::after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: #d2ebaf;
+  opacity: 0.5;
+  z-index: -1;
+  transition: 0.5s;
+}
+
+.tips-cards:hover::after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  opacity: 0.3;
+  transition: 0.5s;
+}
+
+.tips-cards:hover h2 {
+  color: #1E91D6;
+}
+
+.tips-cards:hover p,
+.tips-cards:hover span {
+  color: #44690d;
+}
+
+.footer {
+  width: 100%;
+  height: 350px;
+  background-color: rgba(156, 207, 80, 0.7);
+}
+
+.footer-content {
+  width: 600px;
+  height: 100%;
+  margin: auto;
+  text-align: center;
+}
+
+.footer-image {
+  width: 250px;
+  height: 210px;
+  border-radius: 15px;
+  margin: auto;
+  padding-top: 20px;
+}
+
+.footer-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+
+.icons ul {
+  list-style: none;
+  margin: 30px 0px 15px 0px;
+}
+
+.icons ul li {
+  display: inline-block;
+  margin-left: 5px;
+  background-color: #81b237;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.icons ul li i {
+  font-size: 35px;
+  line-height: 60px;
+}
+
+.icons ul li:hover {
+  background-color: #679228;
+  transition: 0.5s;
+}
+
+.footer-content p {
+  color: #587926;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 12px;
+}
